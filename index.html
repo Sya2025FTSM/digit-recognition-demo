@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>TensorFlow.js Digit Recognition</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+</head>
+<body>
+
+<h2>TensorFlow.js Model Demo</h2>
+<p>If you see this page, the website is working.</p>
+
+<script>
+async function loadModel() {
+  const model = await tf.loadLayersModel('tfjs_model/model.json');
+  console.log("Model loaded");
+}
+loadModel();
+</script>
+
+</body>
+</html>
